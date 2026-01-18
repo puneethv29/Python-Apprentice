@@ -19,6 +19,27 @@ tina = turtle.Turtle()                  # Create a turtle named tina
 
 ... # Your code here
 
+tina.penup()     
+tina.goto(0, -75)
+tina.pendown()     
+
+tina.pendown()
+tina.color('red')                       # Set the color of tina to red
+tina.begin_fill()
+tina.circle(70)
+tina.end_fill()
+
+tina.penup()     
+tina.goto(0, 75)
+tina.pendown()     
+
+
+tina.color('blue')                       # Set the color of tina to blue
+tina.begin_fill()
+tina.circle(70)
+tina.end_fill()
+tina.pendown()
+
 turtle.exitonclick()                    # Close the window when we click on it
 
 # Dont forget to check in your code!
